@@ -6,8 +6,6 @@
       .l{font:600 15px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#E6E6E6}
       .d{font:400 13px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#8B8B8B}
       .n{font:700 34px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#F5F5F5}
-      .seg{fill:none;stroke-width:30;animation:in 1.2s ease-out both}
-      @keyframes in{from{stroke-dasharray:0 503}}
     </style>
   </defs>
   <rect width="800" height="300" rx="14" fill="#0A0A0A"/>
@@ -15,13 +13,12 @@
   <text x="32" y="44" class="t">Projetos por área</text>
   <text x="32" y="66" class="s">Como os 24 repositórios com código se dividem</text>
 
-  <g transform="translate(170 180) rotate(-90)">
-    <circle r="80" fill="none" stroke-width="30" stroke="#1A1A1A"/>
-    <circle r="80" class="seg" stroke="#FF9500" stroke-dasharray="188.5 314.15" stroke-dashoffset="0"/>
-    <circle r="80" class="seg" stroke="#FFC21A" stroke-dasharray="167.6 335.05" stroke-dashoffset="-188.5"/>
-    <circle r="80" class="seg" stroke="#FF6200" stroke-dasharray="83.8 418.85" stroke-dashoffset="-356.1"/>
-    <circle r="80" class="seg" stroke="#B4B4B4" stroke-dasharray="41.9 460.75" stroke-dashoffset="-439.9"/>
-    <circle r="80" class="seg" stroke="#5A5A5A" stroke-dasharray="20.9 481.75" stroke-dashoffset="-481.8"/>
+  <g fill="none" stroke-width="30">
+    <path stroke="#FF9500" d="M170 100 A80 80 0 0 1 226.57 236.57"/>
+    <path stroke="#FFC21A" d="M226.57 236.57 A80 80 0 0 1 92.73 200.71"/>
+    <path stroke="#FF6200" d="M92.73 200.71 A80 80 0 0 1 113.43 123.43"/>
+    <path stroke="#B4B4B4" d="M113.43 123.43 A80 80 0 0 1 149.29 102.73"/>
+    <path stroke="#5A5A5A" d="M149.29 102.73 A80 80 0 0 1 170 100"/>
   </g>
   <text x="170" y="186" text-anchor="middle" class="n">24</text>
   <text x="170" y="206" text-anchor="middle" class="d">projetos</text>
