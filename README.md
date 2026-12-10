@@ -16,9 +16,78 @@ Comecei a programar por curiosidade e fui continuando pela satisfação de ver a
 
 No dia a dia o PHP é a linguagem que mais uso. Também trabalho com JavaScript, Python e Node.js, dependendo do que o projeto pede. Aprendo melhor na prática, então boa parte do que está aqui nasceu de uma ideia que eu quis testar ou de um problema que eu quis resolver.
 
+Com o tempo o projeto deixou de ser só "funcionar" e passou a ser "funcionar sem abrir brecha". Comecei a estudar como as aplicações são atacadas (força bruta, sequestro de sessão, CSRF, clickjacking, vazamento de credencial) e hoje construo pensando nisso desde o login. Do outro lado, gosto de reconhecimento e OSINT: escrevi ferramentas que fazem buscas com Google Dorks e que varrem o GitHub catalogando ferramentas de segurança ofensiva, exploits e payloads.
+
+Também fui para o mobile com React Native e Expo, e para integrações com APIs de verdade, como Open Finance, Google Drive e o próprio GitHub.
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php,js,html,css,bootstrap,nodejs,python,mysql,linux,git,vscode&theme=dark&perline=11" alt="PHP, JavaScript, HTML, CSS, Bootstrap, Node.js, Python, MySQL, Linux, Git, VS Code" />
+  <b>Back-end</b><br><br>
+  <img src="https://skillicons.dev/icons?i=php,nodejs,express,python,flask,mysql&theme=dark" alt="PHP, Node.js, Express, Python, Flask, MySQL" />
 </p>
+
+<p align="center">
+  <b>Front-end e mobile</b><br><br>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,bootstrap,react&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, Bootstrap, React Native" />
+</p>
+
+<p align="center">
+  <b>Infra e ferramentas</b><br><br>
+  <img src="https://skillicons.dev/icons?i=linux,nginx,git,github,githubactions,vscode&theme=dark" alt="Linux, Nginx, Git, GitHub, GitHub Actions, VS Code" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Expo-0A0A0A?style=flat-square&logo=expo&logoColor=FF9500" alt="Expo" />
+  <img src="https://img.shields.io/badge/Socket.IO-0A0A0A?style=flat-square&logo=socketdotio&logoColor=FF9500" alt="Socket.IO" />
+  <img src="https://img.shields.io/badge/PWA%20%2B%20Service%20Worker-0A0A0A?style=flat-square&logo=pwa&logoColor=FF9500" alt="PWA" />
+  <img src="https://img.shields.io/badge/Open%20Finance%20(Pluggy)-0A0A0A?style=flat-square&labelColor=0A0A0A" alt="Open Finance" />
+  <img src="https://img.shields.io/badge/Google%20Drive%20API-0A0A0A?style=flat-square&logo=googledrive&logoColor=FF9500" alt="Google Drive API" />
+  <img src="https://img.shields.io/badge/GitHub%20API-0A0A0A?style=flat-square&logo=github&logoColor=FF9500" alt="GitHub API" />
+  <img src="https://img.shields.io/badge/yt--dlp-0A0A0A?style=flat-square&logo=youtube&logoColor=FF9500" alt="yt-dlp" />
+  <img src="https://img.shields.io/badge/FFmpeg-0A0A0A?style=flat-square&logo=ffmpeg&logoColor=FF9500" alt="FFmpeg" />
+  <img src="https://img.shields.io/badge/aiohttp-0A0A0A?style=flat-square&logo=aiohttp&logoColor=FF9500" alt="aiohttp" />
+  <img src="https://img.shields.io/badge/BeautifulSoup-0A0A0A?style=flat-square&logo=python&logoColor=FF9500" alt="BeautifulSoup" />
+  <img src="https://img.shields.io/badge/scikit--learn-0A0A0A?style=flat-square&logo=scikitlearn&logoColor=FF9500" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/Apache-0A0A0A?style=flat-square&logo=apache&logoColor=FF9500" alt="Apache" />
+  <img src="https://img.shields.io/badge/phpMyAdmin-0A0A0A?style=flat-square&logo=phpmyadmin&logoColor=FF9500" alt="phpMyAdmin" />
+  <img src="https://img.shields.io/badge/EAS%20Build-0A0A0A?style=flat-square&logo=expo&logoColor=FF9500" alt="EAS Build" />
+</p>
+
+### Segurança no que eu construo
+
+<table>
+  <tr>
+    <th width="50%" align="left">Defesas que aplico</th>
+    <th width="50%" align="left">Lado ofensivo: o que estudo e uso</th>
+  </tr>
+  <tr>
+    <td valign="top">
+      <b>Login e sessão</b><br>
+      <sub>senha com <code>password_hash</code>, bloqueio por 15 min após 5 erros (força bruta), sessão que expira sozinha, cookies <code>HttpOnly</code>, <code>Secure</code> e <code>SameSite=Strict</code></sub>
+      <br><br>
+      <b>Requisições</b><br>
+      <sub>token CSRF no login e na saída, cabeçalhos contra clickjacking, HTTPS com HSTS</sub>
+      <br><br>
+      <b>Segredos e servidor</b><br>
+      <sub>credenciais em <code>.env</code> e fora do Git, usuário do MySQL com o mínimo de permissão, pastas internas bloqueadas no Apache e no Nginx</sub>
+      <br><br>
+      <b>Integridade</b><br>
+      <sub>hash SHA-256 para validar backups, middlewares de autenticação nas rotas privadas da API</sub>
+    </td>
+    <td valign="top">
+      <b>OSINT e Google Dorks</b><br>
+      <sub>buscas avançadas com <code>site:</code>, <code>filetype:</code>, <code>intitle:</code> e outros operadores para achar o que está exposto</sub>
+      <br><br>
+      <b>Reconhecimento em massa</b><br>
+      <sub>crawler assíncrono que varre o GitHub atrás de exploits, payloads e ferramentas de recon, remove duplicatas e guarda tudo em MySQL</sub>
+      <br><br>
+      <b>Mapeamento do arsenal</b><br>
+      <sub>painel com ranking, histórico de varreduras e monitoramento das ferramentas encontradas</sub>
+      <br><br>
+      <b>Pensar como atacante</b><br>
+      <sub>cada defesa da coluna ao lado nasceu de entender o ataque: força bruta, sequestro de sessão, CSRF, clickjacking e vazamento de credencial</sub>
+    </td>
+  </tr>
+</table>
 
 ## Projetos que mais gosto
 
