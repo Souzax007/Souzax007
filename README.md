@@ -1,129 +1,95 @@
-<!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8957e5&height=200&section=header&text=Marcos%20Souza&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desenvolvedor%20Web%20Full%20Stack&descAlignY=58&descSize=18" alt="Banner Marcos Souza" />
+  <img src="https://raw.githubusercontent.com/Souzax007/souzax-brand/main/03-banner-redes-sociais/og-image-1200x630.png" alt="SouzaX · Desenvolvimento, Inovação, Tecnologia" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Transformando+caf%C3%A9+em+c%C3%B3digo+%E2%98%95;Do+banco+de+dados+%C3%A0+interface+%F0%9F%9A%80;PHP+%7C+JavaScript+%7C+Python+%7C+Node.js;Sempre+aprendendo+algo+novo+%F0%9F%93%9A" alt="Typing SVG" />
-  </a>
+  <a href="https://souzax.site.je/"><img src="https://img.shields.io/badge/souzax.site.je-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=FF9500" alt="Site" /></a>
+  <a href="https://github.com/Souzax007?tab=repositories"><img src="https://img.shields.io/badge/reposit%C3%B3rios-0A0A0A?style=for-the-badge&logo=github&logoColor=FF9500" alt="Repositórios" /></a>
+  <a href="https://github.com/Souzax007/souzax-brand"><img src="https://img.shields.io/badge/marca%20SouzaX-0A0A0A?style=for-the-badge&logo=adobeillustrator&logoColor=FF9500" alt="Marca SouzaX" /></a>
 </p>
+
+## Oi, eu sou o Marcos
+
+Sou desenvolvedor web e assino meus projetos como **SouzaX**.
+
+Comecei a programar por curiosidade e fui continuando pela satisfação de ver algo que criei funcionando. Gosto de pegar uma ideia e levar do zero até o fim: a tela, a regra de negócio e o banco de dados.
+
+No dia a dia o PHP é a linguagem que mais uso. Também trabalho com JavaScript, Python e Node.js, dependendo do que o projeto pede. Aprendo melhor na prática, então boa parte do que está aqui nasceu de uma ideia que eu quis testar ou de um problema que eu quis resolver.
 
 <p align="center">
-  <a href="https://souzax.site.je/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-souzax.site.je-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Souzax007&style=for-the-badge&color=8957e5&label=VISITAS" alt="Visitas ao perfil" />
-  <a href="https://github.com/Souzax007?tab=followers"><img src="https://img.shields.io/github/followers/Souzax007?style=for-the-badge&logo=github&color=0d1117" alt="Seguidores" /></a>
+  <img src="https://skillicons.dev/icons?i=php,js,html,css,bootstrap,nodejs,python,mysql,linux,git,vscode&theme=dark&perline=11" alt="PHP, JavaScript, HTML, CSS, Bootstrap, Node.js, Python, MySQL, Linux, Git, VS Code" />
 </p>
 
----
-
-## 👨‍💻 Sobre mim
-
-Sou o **Marcos**, desenvolvedor web e sempre aprendendo algo novo. Comecei a programar por **curiosidade** e continuei pela satisfação de ver algo que criei **funcionando de verdade**.
-
-Gosto de construir projetos **do zero**: da interface à lógica da aplicação, passando pelo banco de dados.
-
-- 🐘 **PHP** é a linguagem do meu dia a dia
-- ⚡ Também trabalho com **JavaScript, Python e Node.js**, conforme o projeto pede
-- 🧪 Aprendo na prática: muitas tecnologias que conheço vieram de uma ideia que eu quis testar
-- 🎯 Interesse em **desenvolvimento web, sistemas, bancos de dados** e ferramentas que facilitam a vida do dev
-
----
-
-## 🛠️ Tecnologias
-
-<p align="center">
-  <b>Front-end</b><br><br>
-  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap&theme=dark" alt="Front-end" />
-</p>
-
-<p align="center">
-  <b>Back-end e banco de dados</b><br><br>
-  <img src="https://skillicons.dev/icons?i=php,nodejs,python,mysql&theme=dark" alt="Back-end" />
-</p>
-
-<p align="center">
-  <b>Ferramentas</b><br><br>
-  <img src="https://skillicons.dev/icons?i=linux,git,github,vscode,codepen&theme=dark" alt="Ferramentas" />
-</p>
-
----
-
-## 🚀 Projetos em destaque
+## Projetos que mais gosto
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>💰 <a href="https://github.com/Souzax007/Finan-a">Finan-a</a></h3>
-      <p>Aplicação web de finanças pessoais no formato <b>PWA</b>: dá para instalar no celular e usar como app.</p>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-      <img src="https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white" />
+      <a href="https://github.com/Souzax007/souzax-financas"><b>SouzaX Finanças</b></a><br>
+      <sub>PHP · JavaScript · PWA</sub>
+      <p>Finanças pessoais com os dados reais do banco via Open Finance: saldo, fatura do cartão, gastos fixos, dívidas e relatórios. Instala no celular como app.</p>
     </td>
     <td width="50%" valign="top">
-      <h3>🎬 <a href="https://github.com/Souzax007/SGS-Stream">SGS-Stream</a></h3>
-      <p>Central multimídia local para guardar e reproduzir filmes, séries e músicas, no estilo de uma plataforma de streaming.</p>
-      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+      <a href="https://github.com/Souzax007/sgs-stream"><b>SGS Stream</b></a><br>
+      <sub>PHP · MySQL · JavaScript</sub>
+      <p>Central de mídia local para filmes, séries e músicas, no estilo dos serviços de streaming, só que com os seus próprios arquivos.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>💈 <a href="https://github.com/Souzax007/SGS-Admin">SGS-Admin</a></h3>
-      <p>Painel de gestão para barbearia, com login, controle de agendamentos e visão geral do negócio.</p>
-      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+      <a href="https://github.com/Souzax007/sgs-music"><b>SGS Music</b></a><br>
+      <sub>PHP · MySQL · JavaScript</sub>
+      <p>Player para a própria biblioteca de músicas, sem anúncios, com favoritos, histórico e reprodução por álbum ou aleatória.</p>
     </td>
     <td width="50%" valign="top">
-      <h3>☁️ <a href="https://github.com/Souzax007/APP_BKP">APP_BKP</a></h3>
-      <p>Faz backup das aplicações e envia automaticamente para o <b>Google Drive</b>. Por que não criar a sua própria ferramenta?</p>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/Google%20Drive-4285F4?style=flat-square&logo=googledrive&logoColor=white" />
+      <a href="https://github.com/Souzax007/backup-google-drive"><b>Backup no Google Drive</b></a><br>
+      <sub>Python</sub>
+      <p>Faz o backup das aplicações e manda direto para o Google Drive. Já existe pronto por aí, mas eu quis ter a minha.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🔔 <a href="https://github.com/Souzax007/NotiCaptureApp">NotiCaptureApp</a></h3>
-      <p>App Android que captura e organiza todas as notificações que chegam ao dispositivo.</p>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-      <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" />
+      <a href="https://github.com/Souzax007/shadow-index-web"><b>Shadow Index Web</b></a><br>
+      <sub>JavaScript</sub>
+      <p>Interface que organiza, filtra e mostra estatísticas do catálogo coletado pelo <a href="https://github.com/Souzax007/shadow-index">shadow-index</a>.</p>
     </td>
     <td width="50%" valign="top">
-      <h3>🔎 <a href="https://github.com/Souzax007/aplicacao-shadow-index-web">Shadow Index Web</a></h3>
-      <p>Interface que exibe, organiza e filtra um catálogo de ferramentas, com estatísticas e navegação.</p>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+      <a href="https://github.com/Souzax007/noticapture-app"><b>NotiCapture</b></a><br>
+      <sub>TypeScript · Android</sub>
+      <p>App Android que guarda todas as notificações que chegam no celular, para consultar depois.</p>
     </td>
   </tr>
 </table>
 
-<p align="center">
-  <a href="https://github.com/Souzax007?tab=repositories">
-    <img src="https://img.shields.io/badge/Ver%20todos%20os%20reposit%C3%B3rios-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="Ver todos os repositórios" />
-  </a>
-</p>
-
----
-
-## 📊 Estatísticas
+## Em números
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Souzax007&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
-</p>
-
----
-
-## 🌱 Atualmente
-
-- 🔭 Trabalhando em projetos pessoais e testando novas ideias
-- 📚 Estudando novas tecnologias conforme os projetos pedem
-- 🧩 Experimentando ferramentas diferentes em projetos menores
-
----
-
-<p align="center">
-  <b>Obrigado por visitar meu perfil!</b> 🙌<br>
-  Quer conversar sobre um projeto ou trocar uma ideia sobre programação? Entre em contato pelo meu <a href="https://souzax.site.je/">portfólio</a>.
+  <img src="./assets/linguagens.svg" alt="Linguagem principal por repositório" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8957e5,50:1f6feb,100:0d1117&height=120&section=footer" alt="Rodapé" />
+  <img src="./assets/areas.svg" alt="Projetos por área" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Souzax007&locale=pt_BR&hide_border=true&background=0A0A0A&ring=FF9500&fire=FF9500&currStreakNum=FFFFFF&currStreakLabel=FF9500&sideNums=FFFFFF&sideLabels=E6E6E6&dates=8B8B8B&stroke=333333" alt="Sequência de contribuições" width="100%" />
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Souzax007/Souzax007/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Souzax007/Souzax007/output/snake-light.svg" />
+  <img alt="Cobrinha percorrendo o gráfico de contribuições" src="https://raw.githubusercontent.com/Souzax007/Souzax007/output/snake-dark.svg" width="100%" />
+</picture>
+
+## Agora
+
+Estou reformulando o [meu portfólio](https://github.com/Souzax007/portfolio) e evoluindo a linha SGS. Quando bate uma ideia nova, ela costuma virar um repositório pequeno aqui antes de virar projeto de verdade.
+
+Se quiser trocar uma ideia sobre algum projeto, me chama pelo [site](https://souzax.site.je/).
+
+<br>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Souzax007/souzax-brand/main/01-icone-principal/souzax-icone-64x64.png" alt="SX" width="40" /><br>
+  <sub>SouzaX · Desenvolvimento · Inovação · Tecnologia</sub>
 </p>
