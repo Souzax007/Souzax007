@@ -36,6 +36,11 @@ Também fui para o mobile com React Native e Expo, e para integrações com APIs
 </p>
 
 <p align="center">
+  <b>Segurança e testes de invasão</b><br><br>
+  <img src="./assets/seguranca.svg" alt="Kali Linux, OWASP, Nmap, Burp Suite, Metasploit, Wireshark, Hack The Box, TryHackMe" />
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Expo-0A0A0A?style=flat-square&logo=expo&logoColor=FF9500" alt="Expo" />
   <img src="https://img.shields.io/badge/Socket.IO-0A0A0A?style=flat-square&logo=socketdotio&logoColor=FF9500" alt="Socket.IO" />
   <img src="https://img.shields.io/badge/PWA%20%2B%20Service%20Worker-0A0A0A?style=flat-square&logo=pwa&logoColor=FF9500" alt="PWA" />
@@ -51,43 +56,6 @@ Também fui para o mobile com React Native e Expo, e para integrações com APIs
   <img src="https://img.shields.io/badge/phpMyAdmin-0A0A0A?style=flat-square&logo=phpmyadmin&logoColor=FF9500" alt="phpMyAdmin" />
   <img src="https://img.shields.io/badge/EAS%20Build-0A0A0A?style=flat-square&logo=expo&logoColor=FF9500" alt="EAS Build" />
 </p>
-
-### Segurança no que eu construo
-
-<table>
-  <tr>
-    <th width="50%" align="left">Defesas que aplico</th>
-    <th width="50%" align="left">Lado ofensivo: o que estudo e uso</th>
-  </tr>
-  <tr>
-    <td valign="top">
-      <b>Login e sessão</b><br>
-      <sub>senha com <code>password_hash</code>, bloqueio por 15 min após 5 erros (força bruta), sessão que expira sozinha, cookies <code>HttpOnly</code>, <code>Secure</code> e <code>SameSite=Strict</code></sub>
-      <br><br>
-      <b>Requisições</b><br>
-      <sub>token CSRF no login e na saída, cabeçalhos contra clickjacking, HTTPS com HSTS</sub>
-      <br><br>
-      <b>Segredos e servidor</b><br>
-      <sub>credenciais em <code>.env</code> e fora do Git, usuário do MySQL com o mínimo de permissão, pastas internas bloqueadas no Apache e no Nginx</sub>
-      <br><br>
-      <b>Integridade</b><br>
-      <sub>hash SHA-256 para validar backups, middlewares de autenticação nas rotas privadas da API</sub>
-    </td>
-    <td valign="top">
-      <b>OSINT e Google Dorks</b><br>
-      <sub>buscas avançadas com <code>site:</code>, <code>filetype:</code>, <code>intitle:</code> e outros operadores para achar o que está exposto</sub>
-      <br><br>
-      <b>Reconhecimento em massa</b><br>
-      <sub>crawler assíncrono que varre o GitHub atrás de exploits, payloads e ferramentas de recon, remove duplicatas e guarda tudo em MySQL</sub>
-      <br><br>
-      <b>Mapeamento do arsenal</b><br>
-      <sub>painel com ranking, histórico de varreduras e monitoramento das ferramentas encontradas</sub>
-      <br><br>
-      <b>Pensar como atacante</b><br>
-      <sub>cada defesa da coluna ao lado nasceu de entender o ataque: força bruta, sequestro de sessão, CSRF, clickjacking e vazamento de credencial</sub>
-    </td>
-  </tr>
-</table>
 
 ## Projetos que mais gosto
 
