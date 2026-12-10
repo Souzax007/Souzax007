@@ -44,7 +44,7 @@ Gosto de construir projetos **do zero**: da interface à lógica da aplicação,
 
 <p align="center">
   <b>Ferramentas</b><br><br>
-  <img src="https://skillicons.dev/icons?i=linux,git,github,vscode,apache,codepen&theme=dark" alt="Ferramentas" />
+  <img src="https://skillicons.dev/icons?i=linux,git,github,vscode,codepen&theme=dark" alt="Ferramentas" />
 </p>
 
 ---
@@ -106,16 +106,7 @@ Gosto de construir projetos **do zero**: da interface à lógica da aplicação,
 ## 📊 Estatísticas
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Souzax007&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Estatísticas do GitHub" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Souzax007&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Linguagens mais usadas" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=Souzax007&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Souzax007&theme=tokyo-night&hide_border=true&area=true" alt="Gráfico de atividade" />
 </p>
 
 ---
