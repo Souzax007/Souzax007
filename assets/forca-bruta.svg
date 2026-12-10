@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="329" height="48" viewBox="0 0 1756 256" role="img" aria-label="Força bruta e quebra de senha">
+  <g transform="translate(0 0)"><title>THC Hydra</title>
+    <rect width="256" height="256" rx="60" fill="#242938"/>
+    <text x="128" y="120" text-anchor="middle" font-family="Consolas,'DejaVu Sans Mono','Courier New',monospace" font-weight="700" font-size="70" fill="#FF4D4D">***</text>
+    <text x="128" y="196" text-anchor="middle" font-family="Consolas,'DejaVu Sans Mono','Courier New',monospace" font-weight="700" font-size="54" fill="#E6E6E6">hydra</text>
+  </g>
+  <g transform="translate(300 0)"><title>Medusa</title>
+    <rect width="256" height="256" rx="60" fill="#242938"/>
+    <text x="128" y="120" text-anchor="middle" font-family="Consolas,'DejaVu Sans Mono','Courier New',monospace" font-weight="700" font-size="70" fill="#FF4D4D">u:p</text>
+    <text x="128" y="196" text-anchor="middle" font-family="Consolas,'DejaVu Sans Mono','Courier New',monospace" font-weight="700" font-size="54" fill="#E6E6E6">medusa</text>
+  </g>
+  <g transform="translate(600 0)"><title>John the Ripper</title>
+    <rect width="256" height="256" rx="60" fill="#242938"/>
+    <text x="128" y="120" text-anchor="middle" font-family="Consolas,'DejaVu Sans Mono','Courier New',monospace" font-weight="700" font-size="70" fill="#FF4D4D">$6$</text>
+    <text x="128" y="196" text-anchor="middle" font-family="Consolas,'DejaVu Sans Mono','Courier New',monospace" font-weight="700" font-size="54" fill="#E6E6E6">john</text>
+  </g>
+  <g transform="translate(900 0)"><title>Hashcat</title>
+    <rect width="256" height="256" rx="60" fill="#242938"/>
+    <path transform="translate(38 38) scale(7.5)" fill="#FFFFFF" d="M11.977 0c-.77.003-1.534.136-2.01.4C9.07.875 7.935.98 6.51.663L5.453.453l.818.765c.977.924 1.664 2.428 1.664 3.67 0 1.029 1.161 2.507 2.375 3.009.792.316.819.396.66 1.557-.791 5.887-1.504 8.422-2.771 9.873-1.083 1.268-1.32 1.875-1.32 3.326V24h10.295v-1.347c0-1.425-.237-2.032-1.267-3.273-1.293-1.557-2.217-4.752-2.64-9.16-.211-2.006-.185-2.086.396-2.218.924-.237 2.402-2.059 2.587-3.194.106-.554.238-1.346.317-1.742.053-.423.554-1.162 1.056-1.663l.924-.925-1.03.185c-1.372.29-2.587.185-3.51-.29-.49-.25-1.261-.376-2.03-.373M9.039 5.257h.004c.238 0 2.06 1.082 2.06 1.214 0 .317-.872.026-1.505-.554-.39-.338-.652-.65-.56-.66m5.976.058c.097-.003-.097.195-.56.602-.396.37-.924.66-1.161.66-.528 0-.37-.159.765-.792.557-.31.87-.468.956-.47"/>
+  </g>
+  <g transform="translate(1200 0)"><title>SecLists (wordlists)</title>
+    <rect width="256" height="256" rx="60" fill="#242938"/>
+    <text x="128" y="120" text-anchor="middle" font-family="Consolas,'DejaVu Sans Mono','Courier New',monospace" font-weight="700" font-size="66" fill="#FF4D4D">[a-z]</text>
+    <text x="128" y="196" text-anchor="middle" font-family="Consolas,'DejaVu Sans Mono','Courier New',monospace" font-weight="700" font-size="44" fill="#E6E6E6">seclists</text>
+  </g>
+  <g transform="translate(1500 0)"><title>Crunch (gerador de wordlists)</title>
+    <rect width="256" height="256" rx="60" fill="#242938"/>
+    <text x="128" y="120" text-anchor="middle" font-family="Consolas,'DejaVu Sans Mono','Courier New',monospace" font-weight="700" font-size="70" fill="#FF4D4D">aaa</text>
+    <text x="128" y="196" text-anchor="middle" font-family="Consolas,'DejaVu Sans Mono','Courier New',monospace" font-weight="700" font-size="54" fill="#E6E6E6">crunch</text>
+  </g>
+</svg>

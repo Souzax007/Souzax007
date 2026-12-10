@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="273" height="48" viewBox="0 0 1456 256" role="img" aria-label="Phishing e sequestro de sessão">
+  <g transform="translate(0 0)"><title>GoPhish</title>
+    <rect width="256" height="256" rx="60" fill="#242938"/>
+    <text x="128" y="120" text-anchor="middle" font-family="Consolas,'DejaVu Sans Mono','Courier New',monospace" font-weight="700" font-size="70" fill="#FF9500">&gt;&lt;&gt;</text>
+    <text x="128" y="196" text-anchor="middle" font-family="Consolas,'DejaVu Sans Mono','Courier New',monospace" font-weight="700" font-size="50" fill="#E6E6E6">gophish</text>
+  </g>
+  <g transform="translate(300 0)"><title>Social-Engineer Toolkit</title>
+    <rect width="256" height="256" rx="60" fill="#242938"/>
+    <text x="128" y="120" text-anchor="middle" font-family="Consolas,'DejaVu Sans Mono','Courier New',monospace" font-weight="700" font-size="70" fill="#FF9500">SET</text>
+    <text x="128" y="196" text-anchor="middle" font-family="Consolas,'DejaVu Sans Mono','Courier New',monospace" font-weight="700" font-size="35" fill="#E6E6E6">se-toolkit</text>
+  </g>
+  <g transform="translate(600 0)"><title>Evilginx (roubo de sessão)</title>
+    <rect width="256" height="256" rx="60" fill="#242938"/>
+    <text x="128" y="120" text-anchor="middle" font-family="Consolas,'DejaVu Sans Mono','Courier New',monospace" font-weight="700" font-size="70" fill="#FF9500">{ }</text>
+    <text x="128" y="196" text-anchor="middle" font-family="Consolas,'DejaVu Sans Mono','Courier New',monospace" font-weight="700" font-size="44" fill="#E6E6E6">evilginx</text>
+  </g>
+  <g transform="translate(900 0)"><title>Bettercap (MITM)</title>
+    <rect width="256" height="256" rx="60" fill="#242938"/>
+    <text x="128" y="120" text-anchor="middle" font-family="Consolas,'DejaVu Sans Mono','Courier New',monospace" font-weight="700" font-size="70" fill="#FF9500">&lt;-&gt;</text>
+    <text x="128" y="196" text-anchor="middle" font-family="Consolas,'DejaVu Sans Mono','Courier New',monospace" font-weight="700" font-size="39" fill="#E6E6E6">bettercap</text>
+  </g>
+  <g transform="translate(1200 0)"><title>BeEF (sequestro de navegador)</title>
+    <rect width="256" height="256" rx="60" fill="#242938"/>
+    <text x="128" y="120" text-anchor="middle" font-family="Consolas,'DejaVu Sans Mono','Courier New',monospace" font-weight="700" font-size="70" fill="#FF9500">&lt;/&gt;</text>
+    <text x="128" y="196" text-anchor="middle" font-family="Consolas,'DejaVu Sans Mono','Courier New',monospace" font-weight="700" font-size="54" fill="#E6E6E6">beef</text>
+  </g>
+</svg>
