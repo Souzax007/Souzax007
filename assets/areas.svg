@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="300" viewBox="0 0 800 300" role="img" aria-label="Projetos por área">
+  <defs>
+    <style>
+      .t{font:600 20px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#F5F5F5}
+      .s{font:400 13px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#8B8B8B}
+      .l{font:600 15px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#E6E6E6}
+      .d{font:400 13px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#8B8B8B}
+      .n{font:700 34px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#F5F5F5}
+      .seg{fill:none;stroke-width:30;animation:in 1.2s ease-out both}
+      @keyframes in{from{stroke-dasharray:0 503}}
+    </style>
+  </defs>
+  <rect width="800" height="300" rx="14" fill="#0A0A0A"/>
+  <rect x="0.5" y="0.5" width="799" height="299" rx="14" fill="none" stroke="#222"/>
+  <text x="32" y="44" class="t">Projetos por área</text>
+  <text x="32" y="66" class="s">Como os 24 repositórios com código se dividem</text>
+
+  <g transform="translate(170 180) rotate(-90)">
+    <circle r="80" fill="none" stroke-width="30" stroke="#1A1A1A"/>
+    <circle r="80" class="seg" stroke="#FF9500" stroke-dasharray="188.5 314.15" stroke-dashoffset="0"/>
+    <circle r="80" class="seg" stroke="#FFC21A" stroke-dasharray="167.6 335.05" stroke-dashoffset="-188.5"/>
+    <circle r="80" class="seg" stroke="#FF6200" stroke-dasharray="83.8 418.85" stroke-dashoffset="-356.1"/>
+    <circle r="80" class="seg" stroke="#B4B4B4" stroke-dasharray="41.9 460.75" stroke-dashoffset="-439.9"/>
+    <circle r="80" class="seg" stroke="#5A5A5A" stroke-dasharray="20.9 481.75" stroke-dashoffset="-481.8"/>
+  </g>
+  <text x="170" y="186" text-anchor="middle" class="n">24</text>
+  <text x="170" y="206" text-anchor="middle" class="d">projetos</text>
+
+  <g transform="translate(340 104)">
+    <rect width="14" height="14" rx="3" fill="#FF9500"/>
+    <text x="24" y="12" class="l">Sistemas web · 9</text>
+    <text x="24" y="30" class="d">SGS Music, SGS Stream, SGS Admin, Finanças, API Express, Rastreador…</text>
+
+    <rect y="44" width="14" height="14" rx="3" fill="#FFC21A"/>
+    <text x="24" y="56" class="l">Front-end e layouts · 8</text>
+    <text x="24" y="74" class="d">Portfólio, Tattoo, Pizzaria, Streaming, NFT, CSSBattle…</text>
+
+    <rect y="88" width="14" height="14" rx="3" fill="#FF6200"/>
+    <text x="24" y="100" class="l">Python e automação · 4</text>
+    <text x="24" y="118" class="d">Backup no Google Drive, Shadow Index, buscador no terminal…</text>
+
+    <rect y="132" width="14" height="14" rx="3" fill="#B4B4B4"/>
+    <text x="24" y="144" class="l">Mobile · 2</text>
+
+    <rect y="160" width="14" height="14" rx="3" fill="#5A5A5A"/>
+    <text x="24" y="172" class="l">Desafios de lógica · 1</text>
+  </g>
+</svg>
