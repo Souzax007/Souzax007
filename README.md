@@ -37,7 +37,13 @@ Também fui para o mobile com React Native e Expo, e para integrações com APIs
 
 <p align="center">
   <b>Segurança e testes de invasão</b><br><br>
-  <img src="./assets/seguranca.svg" alt="Kali Linux, OWASP, Nmap, Burp Suite, Metasploit, Wireshark, Hashcat, Hack The Box, TryHackMe" />
+  <img src="./assets/seguranca.svg" alt="Kali Linux, OWASP, Nmap, Burp Suite, Metasploit, Wireshark, Hashcat, Hack The Box, TryHackMe" /><br><br>
+  <sub>For&#231;a bruta e quebra de senha</sub><br>
+  <img src="./assets/forca-bruta.svg" alt="Hydra, Medusa, John the Ripper, Hashcat, SecLists, Crunch" /><br><br>
+  <sub>OSINT e reconhecimento</sub><br>
+  <img src="./assets/osint.svg" alt="Google Dorks, Shodan, Maltego, theHarvester, SpiderFoot, Sherlock" /><br><br>
+  <sub>Phishing e sequestro de sess&#227;o</sub><br>
+  <img src="./assets/phishing.svg" alt="GoPhish, Social-Engineer Toolkit, Evilginx, Bettercap, BeEF" />
 </p>
 
 <p align="center">
